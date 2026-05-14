@@ -23,3 +23,5 @@
 ### Пример запуска программы без действий в ней
 <img width="1919" height="1140" alt="image" src="https://github.com/user-attachments/assets/dcf65b18-9507-4c4f-8c96-beff4d9aa77d" />
 
+### Пример запуска программы с действием (например поиск)
+<img width="1919" height="1199" alt="image" src="https://github.com/user-attachments/assets/df5b1188-9d45-4712-ba97-eef4aba45e85" />
