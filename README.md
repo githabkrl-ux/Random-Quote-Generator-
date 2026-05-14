@@ -1,4 +1,4 @@
-<img width="1919" height="1140" alt="image" src="https://github.com/user-attachments/assets/60d84d18-5d36-40ee-9c02-409cb4a52d3a" /># Random-Quote-Generator
+# Random-Quote-Generator
 **Автор:** Хижняк Кирилл Евгеньевич 
 **Вариант:** №1 Random-Quote-Generator  
 **Дата сдачи:** 14.05.2026
@@ -21,4 +21,5 @@
 ---
 
 ### Пример запуска программы без действий в ней
+<img width="1919" height="1140" alt="image" src="https://github.com/user-attachments/assets/dcf65b18-9507-4c4f-8c96-beff4d9aa77d" />
 
